@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/style/main.css">
     <link rel="stylesheet" href="./assets/style/fonts.css">
+    <link rel="stylesheet" href="./assets/style/media.css">
     <title>PORSCHE</title>
 </head>
 <body>
 
 <header class="header">
     <nav class="nav">
+      <input type="checkbox" id="toggle">
         <div class="nav__content container">
            <a href="" class="nav__logo">
              <img src="./assets/images/logo.png" alt="" width="65px" height="78px" >
@@ -38,6 +40,12 @@
 
            </ul>
 
+           <label for="toggle" class="toggle-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+           </label>
+
         </div>
     </nav>
     <div class="header__content">
@@ -60,7 +68,9 @@
          </p>
          <p>It represents an enhanced version of the legendary Porsche 911, with a reinforced structure, improved aerodynamic characteristics, and a powerful engine to ensure maximum performance on the track.</p>
       </div>
-      <img src="./assets/images/car.png" alt="">
+     <div class="info__content-img">
+       <img src="./assets/images/car.png" alt="">
+     </div>
    </div>
    </section>
 
@@ -68,16 +78,20 @@
       <div class="gallery__content container">
        <h2>GALLERY</h2>
        <div class="gallery__content-top">
-         <img src="./assets/images/gallery1.png" alt=""
-         width="540" height="278" >
-         <img src="./assets/images/gallery2.png" alt=""
-         width="540" height="278" >
+        <div>
+          <img src="./assets/images/gallery1.png" alt=""
+        </div>
+         
+         <div>
+            <img src="./assets/images/gallery2.png" alt=""
+         </div>
+       
        </div>
        <img src="./assets/images/poster.png" alt="">
       </div>
    </section>
 
-  <section class="about">
+ <section class="about">
    <div class="about__content container">
       <h2>ABOUT US</h2>
       <p>Porsche is a German automotive company founded in 1931 by Ferdinand Porsche, an engineer who had previously worked on designing cars such as the Volkswagen Beetle.
@@ -117,7 +131,7 @@ Porsche has always been known for its technological achievements. The company’
       
 
       </form>
-d
+
       <div class="footer__content-data">
           <div class="footer__content-data-item">
             <h3>SOCIAL</h3>
